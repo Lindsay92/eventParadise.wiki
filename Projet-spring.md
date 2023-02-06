@@ -28,6 +28,8 @@
 * Clique droit -> spring -> add starters
 * Ajout : Validation, PostgreSQL, Spring Data JPA (+ Spring web ajouté lors de la configuration du projet)
 
+(JPARepository: extension d'un repository de Spring)
+
 7. Création des entités avec les annotations
 
 8. Création des DTO
