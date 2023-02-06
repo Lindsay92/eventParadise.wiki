@@ -34,10 +34,10 @@ Sur Eclipse: Clique droit -> refactor -> move dans le nouveau dossier créé
 
 7. Création des entités avec les annotations
 
-8. Création des DTO
+8. Création des DTO => DTO en classe et View en Interface
 
-9. Création du Repository
+9. Création du Repository => création d'Interface
 
-10. Création de Services
+10. Création de Services => ex: ProfileService en Interface et ProfilesServiceImpl en Classe
 
 11. Création des Controllers
