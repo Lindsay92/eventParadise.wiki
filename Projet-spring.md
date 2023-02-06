@@ -1,0 +1,41 @@
+1. Nouveau workspace
+
+* New -> spring statrer project
+* Nom: Maven -> Java version 11
+* Groupe: co.simplon.nomChoisi 
+* Description: petite description du projet
+* Package: identique à Groupe
+* NEXT
+* version spring boot : 2.7.6 + spring web
+* NEXT -> FINISH
+* => Lancement de spring boot afin de vérifier si le pojet est correctement configuré
+
+2. Configuration de Git
+
+3. Identification des entités et propriétés
+
+4. Création de la base de données PostgreSQL
+* new -> others -> General -> project 
+* NEXT
+* Nom du dossier (ex: profiles-db)
+* FINISH
+
+5. Création de la base de données
+* Création d'un fichier sql : schema.ddl.sql
+* Création d'un fichier sql: data.dml.sql
+
+6. Configuration de pom.xml
+* Clique droit -> spring -> add starters
+* Ajout : Validation, PostgreSQL, Spring Data JPA (+ Spring web ajouté lors de la configuration du projet)
+
+7. Création des entités avec les annotations
+
+8. Création des DTO
+
+9. Création du Repository
+
+10. Création de Services
+
+11. Création des Controllers
+
+
