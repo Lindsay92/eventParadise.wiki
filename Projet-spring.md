@@ -11,6 +11,8 @@
 * => Lancement de spring boot afin de vérifier si le pojet est correctement configuré
 
 2. Configuration de Git
+Sur windows explorer: création d'un dossier
+Sur Eclipse: Clique droit -> refactor -> move dans le nouveau dossier créé
 
 3. Identification des entités et propriétés
 
@@ -39,5 +41,3 @@
 10. Création de Services
 
 11. Création des Controllers
-
-
