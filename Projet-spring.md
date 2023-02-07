@@ -25,6 +25,7 @@
 
 2.
 * création du dossier db dans Windows Explorer
+* Faire un import depuis Eclipse
 
 ## 5. Création des fichiers SQL dans le nouveau dossier db créé ci-dessous
 * Création d'un fichier sql : schema.ddl.sql
