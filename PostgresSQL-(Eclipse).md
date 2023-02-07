@@ -1,3 +1,7 @@
+**En amont mise à jour de "application properties".**
+
+![image](https://user-images.githubusercontent.com/88188227/217352346-0c6bde5f-cab6-4aa2-9630-6c99de2e9f21.png)
+
 * Création de ma base de données avec **postgresql**
 * Clique droit => show in local Terminal => Git Bash
 * psql -U postgres + mot de passe
