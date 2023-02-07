@@ -16,7 +16,7 @@
 
 ## 3. Identification des entités et propriétés, clés primaires et clés secondaires
 
-## 4. Création du dossier db qui sera dédiée à la base de données PostgreSQL (2 possibilités) (voir wiki db)
+## 4. Création du dossier db qui sera dédiée à la base de données PostgreSQL (2 possibilités) (voir wiki "dossier db")
 1. 
 * new -> others -> General -> project 
 * NEXT
