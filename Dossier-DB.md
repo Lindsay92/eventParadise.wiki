@@ -3,6 +3,9 @@
 1. Procédure pour mettre le dossier en-dehors de workspace
 * création du dossier db dans dossier Windows Explorer où il y a .git
 * Faire un copier-coller d'Eclipse à ce nouveau dossier les fichiers sql => Eclipse fera le lien avec git
+* Faire un import du dossier depuis Eclipse => sélectionner "General" => sélectionner "projects from folder or archive"
+* Via directory, retrouver le dossier db dans le Windows Explorer
+* FINISH
 * Supprimer le dossier db via Eclipse
 * Cocher la case avant de supprimer (case non coché lors de la suppression signifie suppression dans Eclipse mais pas dans le Workspace)
 
