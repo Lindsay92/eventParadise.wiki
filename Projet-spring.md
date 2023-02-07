@@ -16,11 +16,19 @@
 
 ## 3. Identification des entités et propriétés, clés primaires et clés secondaires
 
-## 4. Création de la base de données PostgreSQL
+## 4. Création de la base de données PostgreSQL (2 possibilités) (voir wiki)
+1. 
+
 * new -> others -> General -> project 
 * NEXT
 * Nom du dossier (ex: profiles-db)
 * FINISH
+
+2.
+
+création du dossier dans Windows Explorer
+
+
 
 ## 5. Création des fichiers SQL dans le nouveau dossier créé ci-dessous
 * Création d'un fichier sql : schema.ddl.sql
@@ -47,7 +55,7 @@ _(JPARepository: extension d'un repository de Spring)_
 
 ## 11. Création des Controllers
 
-## 12. Création de ma base de données avec postgresql
+## 12. Création de ma base de données avec postgresql (voir wiki postgresql)
 
 
 
