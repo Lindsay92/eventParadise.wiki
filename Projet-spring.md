@@ -16,21 +16,17 @@
 
 ## 3. Identification des entités et propriétés, clés primaires et clés secondaires
 
-## 4. Création de la base de données PostgreSQL (2 possibilités) (voir wiki)
+## 4. Création du dossier db qui sera dédiée à la base de données PostgreSQL (2 possibilités) (voir wiki db)
 1. 
-
 * new -> others -> General -> project 
 * NEXT
 * Nom du dossier (ex: profiles-db)
 * FINISH
 
 2.
+* création du dossier db dans Windows Explorer
 
-création du dossier dans Windows Explorer
-
-
-
-## 5. Création des fichiers SQL dans le nouveau dossier créé ci-dessous
+## 5. Création des fichiers SQL dans le nouveau dossier db créé ci-dessous
 * Création d'un fichier sql : schema.ddl.sql
 * Création d'un fichier sql: data.dml.sql
 
