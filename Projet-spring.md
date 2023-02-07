@@ -3,16 +3,16 @@
 * New -> spring statrer project
 * Nom: Maven -> Java version 11
 * Groupe: co.simplon.nomChoisi 
-* Description: petite description du projet
+* Description: description du projet en quelques mots
 * Package: identique à Groupe
 * NEXT
-* version spring boot : 2.7.6 + spring web
+* version spring boot : 2.7.6 + ajout "**spring web**"
 * NEXT -> FINISH
-* => Lancement de spring boot afin de vérifier si le pojet est correctement configuré
+* => Lancement de spring boot afin de vérifier si le projet est correctement configuré
 
 2. Configuration de Git
-Sur windows explorer: création d'un dossier
-Sur Eclipse: Clique droit -> refactor -> move dans le nouveau dossier créé
+* Sur windows explorer: création d'un dossier
+* Sur Eclipse: Clique droit -> refactor -> move dans le nouveau dossier créé
 
 3. Identification des entités et propriétés
 
@@ -41,3 +41,6 @@ Sur Eclipse: Clique droit -> refactor -> move dans le nouveau dossier créé
 10. Création de Services => ex: ProfileService en Interface et ProfilesServiceImpl en Classe
 
 11. Création des Controllers
+
+12. Création de ma base de données avec postgresql
+Clique droit 
