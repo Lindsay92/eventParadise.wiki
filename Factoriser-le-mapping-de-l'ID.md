@@ -7,6 +7,8 @@
 
 > Création d'une classe avec _extends AbstractEntity_ (nom par convention)
 
+> Ajout de l'annotation @MappedSuperClass qui contient des éléments de mapping
+
 * Pourquoi l'héritage ? 
 > Il permet de factoriser du code dans les classes parents et bénéficier d'une implémentation déjà existante. 
 
@@ -19,9 +21,9 @@
 
 2. Niveau de visibilité en Java
 4 niveaux de visibilités en Java mais 3 mots clés
-* package visible = no keyword = package default
-* public
-* private
+* package visible = no keyword = package default (permet à une variable ou à une méthode d'être vue par toutes les méthodes d'une classe ou d'autres classes faisant partie du même package)
+* public (accessible depuis n'importe où dans l'application)
+* private (accessible à l'intérieur de la classe)
 * protected
 
 Avec le package visible plus besoin d'avoir un **setId**
