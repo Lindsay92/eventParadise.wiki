@@ -46,7 +46,7 @@ _(JPARepository: extension d'un repository de Spring)_
 * Création d'une Interface
 
 ## 10. Création de Services
-* ex: ProfileService en _Interface _
+* ex: ProfileService en _Interface_
 * ex: ProfilesServiceImpl en _Classe_
 
 ## 11. Création des Controllers
