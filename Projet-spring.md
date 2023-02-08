@@ -27,7 +27,7 @@
 * création du dossier db dans Windows Explorer
 * Faire un import depuis Eclipse
 
-=> (voir wiki "dossier db pour plus d'informations ")
+=> Plus d'informations: https://github.com/Lindsay92/eventParadise/wiki/Dossier-DB
 
 ## 5. Création des fichiers SQL dans le nouveau dossier db créé ci-dessous
 * Création d'un fichier sql : schema.ddl.sql
@@ -54,7 +54,9 @@ _(JPARepository: extension d'un repository de Spring)_
 
 ## 11. Création des Controllers
 
-## 12. Création de ma base de données avec postgresql (voir wiki postgresql)
+## 12. Création de ma base de données avec postgresql 
+
+=> Plus d'information: https://github.com/Lindsay92/eventParadise/wiki/PostgresSQL-(Eclipse)
 
 
 
