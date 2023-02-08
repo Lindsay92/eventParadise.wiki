@@ -16,16 +16,18 @@
 
 ## 3. Identification des entités et propriétés, clés primaires et clés secondaires
 
-## 4. Création du dossier db qui sera dédiée à la base de données PostgreSQL (2 possibilités) (voir wiki "dossier db")
-1. 
+## 4. Création du dossier db qui sera dédiée aux fichiers SQL de PostgreSQL (2 possibilités)
+1. Via Eclipse
 * new -> others -> General -> project 
 * NEXT
 * Nom du dossier (ex: profiles-db)
 * FINISH
 
-2.
+2. Via Windows Explorer
 * création du dossier db dans Windows Explorer
 * Faire un import depuis Eclipse
+
+=> (voir wiki "dossier db pour plus d'informations ")
 
 ## 5. Création des fichiers SQL dans le nouveau dossier db créé ci-dessous
 * Création d'un fichier sql : schema.ddl.sql
