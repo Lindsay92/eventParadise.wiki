@@ -33,6 +33,10 @@
 * Création d'un fichier sql : schema.ddl.sql
 * Création d'un fichier sql: data.dml.sql
 
+Création de ma base de données avec postgresql 
+
+=> Plus d'information: https://github.com/Lindsay92/eventParadise/wiki/PostgresSQL-(Eclipse)
+
 ## 6. Configuration de pom.xml
 * Clique droit -> spring -> add starters
 * Ajout des dépendances : **Validation, PostgreSQL, Spring Data JPA** (+ Spring web ajouté lors de la configuration du projet)
@@ -54,9 +58,6 @@ _(JPARepository: extension d'un repository de Spring)_
 
 ## 11. Création des Controllers
 
-## 12. Création de ma base de données avec postgresql 
-
-=> Plus d'information: https://github.com/Lindsay92/eventParadise/wiki/PostgresSQL-(Eclipse)
 
 
 
