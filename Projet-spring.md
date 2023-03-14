@@ -1,5 +1,5 @@
 ## 1. Nouveau workspace
-
+Spring Initializr
 * New -> spring stater project
 * Nom: Maven -> Java version 11
 * Groupe: co.simplon.nomChoisi 
