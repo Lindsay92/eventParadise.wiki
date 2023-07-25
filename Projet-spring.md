@@ -1,6 +1,6 @@
 ## 1. Nouveau workspace
 Spring Initializr
-* New -> spring starter project
+* New -> other -> spring boot -> spring starter project
 * Nom: Maven -> Java version 11
 * Groupe: co.simplon.nomChoisi 
 * Description: description du projet en quelques mots
